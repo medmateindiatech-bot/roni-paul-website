@@ -7,7 +7,7 @@ import { PERSON_NODE } from "../schema";
 
 export const metadata: Metadata = {
   title: "How many pharmacies are there in India? The data",
-  description: "How many pharmacies India has, government hospitals, post offices, the chemists' strike, prescription rules and chemist margins, each with source and date.",
+  description: "India has 12.40 lakh chemists and druggists (AIOCD, March 2026). Plus pharmacists, hospitals, prescription rules and chemist margins, each sourced and dated.",
   alternates: { canonical: `${PAGE_PATH}/facts` },
   openGraph: { type: "article", url: `${PAGE_PATH}/facts`, title: "India's pharmacy market in numbers", description: "Sourced figures on India's pharmacies, with dates and sources.", images: [{ url: "/roni-paul/og/facts.jpg", width: 1200, height: 630 }] },
 };
@@ -41,7 +41,7 @@ export default function FactsPage() {
         <header className="rp-article-head">
           <p className="rp-eyebrow">Sourced facts · updated {UPDATED}</p>
           <h1 className="rp-article-h1">India&apos;s pharmacy market in numbers</h1>
-          <p className="rp-article-dek">Every figure quoted on this site, with where it comes from and when it was true. Free to cite with attribution.</p>
+          <p className="rp-article-dek">India has about <b>12.40 lakh chemists and druggists</b> (AIOCD, March 2026), more medicine counters than post offices and government hospitals combined. Every figure quoted on this site, with where it comes from and when it was true. Free to cite with attribution.</p>
         </header>
         <div className="rp-facts-list">
           {FACTS_SOURCED.map(f => (

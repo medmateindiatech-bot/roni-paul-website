@@ -26,10 +26,10 @@ const FAQS = [
   { q: "Does Roni Paul speak at colleges?", a: "Yes. Campus talks of 20 to 30 minutes plus Q&A, typically on how to grow from scratch, leaving medicine to build, and building a company in public. He has spoken at colleges across Bengaluru in 2026." },
   { q: "How do I book Roni Paul as a speaker?", a: `Email ${CONTACT.email} with the event name, date, city, audience and format. Replies within two working days. Slides and a talk outline are sent a week before the event; an approved bio and headshot are in the press kit.` },
 ];
-const DESC = "Book Roni Paul, health-tech entrepreneur and MedMate founder, for talks on entrepreneurship, growing from scratch, pharmacy retail and building in public.";
+const DESC = "Roni Paul, MedMate founder, is a health-tech and pharmacy retail speaker for colleges and founder events in India: entrepreneurship, building in public.";
 
 export const metadata: Metadata = {
-  title: "Invite Roni Paul to speak: health-tech talks",
+  title: "Health-tech and pharmacy retail speaker in India",
   description: DESC,
   alternates: { canonical: `${PAGE_PATH}/speaking` },
   openGraph: { type: "website", url: `${PAGE_PATH}/speaking`, title: "Invite Roni Paul to speak", description: DESC, images: [{ url: "/roni-paul/og/speaking.jpg", width: 1200, height: 630 }] },

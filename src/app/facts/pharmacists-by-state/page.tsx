@@ -5,7 +5,7 @@ import { PERSON_NODE } from "../../schema";
 import { DATA_NOTES, INDIA_PHARMACISTS, INDIA_POPULATION_2011, PHARMACISTS_BY_STATE } from "../../pharmacists";
 import { NAME, PAGE_PATH, PAGE_URL, PERSON_ID, SITE_URL, UPDATED } from "../../site";
 
-const DESC = "Registered pharmacists in every Indian state and per lakh of population, from the National Health Profile 2022 and Census 2011, with a downloadable table.";
+const DESC = "India had 13,34,198 registered pharmacists on 15 Dec 2021 (Pharmacy Council of India, NHP 2022), about 110 per lakh people. Every state, with a free CSV.";
 const CSV = "/roni-paul/data/pharmacists-by-state-2021.csv";
 const fmtN = (n: number) => n.toLocaleString("en-IN");
 
@@ -42,7 +42,7 @@ export default function PharmacistsByStatePage() {
         variableMeasured: ["registered pharmacists", "population (Census 2011)", "pharmacists per lakh population"],
       },
       {
-        "@type": "Article", "@id": `${url}#article`, mainEntityOfPage: url, headline: "Pharmacists per lakh people, by Indian state", description: DESC,
+        "@type": "Article", "@id": `${url}#article`, mainEntityOfPage: url, headline: "How many pharmacists does India have? Registered pharmacists by state", description: DESC,
         datePublished: "2026-11-04", dateModified: UPDATED, inLanguage: "en-IN", author: { "@id": PERSON_ID }, publisher: { "@id": PERSON_ID },
         citation: [
           { "@type": "CreativeWork", name: "Central Bureau of Health Intelligence, National Health Profile 2022, Table 5.1.5 (pharmacists as on 15.12.2021, source Pharmacy Council of India)", url: "https://cbhidghs.mohfw.gov.in/" },
@@ -61,8 +61,8 @@ export default function PharmacistsByStatePage() {
         <nav className="rp-crumbs" aria-label="Breadcrumb"><Link href={PAGE_PATH || "/"}>{NAME}</Link><span>/</span><Link href={`${PAGE_PATH}/facts`}>Facts</Link><span>/</span><span>Pharmacists by state</span></nav>
         <header className="rp-article-head">
           <p className="rp-eyebrow">Sourced facts · updated {UPDATED}</p>
-          <h1 className="rp-article-h1">Where India&apos;s pharmacists are</h1>
-          <p className="rp-article-dek">Registered pharmacists per lakh people, state by state, from the National Health Profile 2022 and the 2011 census. Free to cite with attribution. <a href={CSV} download>Download the table (CSV)</a>.</p>
+          <h1 className="rp-article-h1">How many pharmacists does India have? Where they are, by state</h1>
+          <p className="rp-article-dek">India had <b>{fmtN(INDIA_PHARMACISTS)} registered pharmacists</b> (about {(INDIA_PHARMACISTS / 1e5).toFixed(2)} lakh) on 15 December 2021. Below: registered pharmacists per lakh people, state by state, from the National Health Profile 2022 and the 2011 census. Free to cite with attribution. <a href={CSV} download>Download the table (CSV)</a>.</p>
         </header>
         <aside className="rp-tldr" aria-label="In short">
           <h2>In short</h2>
