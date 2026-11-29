@@ -52,7 +52,7 @@ export const sameAs = () => SOCIAL.filter(s => s.url).map(s => s.url);
 /* Search-engine verification tokens (Google Search Console → HTML tag; Bing Webmaster). */
 export const VERIFICATION = {
   google: "",
-  bing: "",
+  bing: "D8B5190A106C17AABB05B5E04EA6D23D",
 };
 
 /* Photos: descriptive file names carry the name + role for image search. */
