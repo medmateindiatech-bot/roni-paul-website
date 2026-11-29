@@ -13,7 +13,7 @@ export const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 /* Google Analytics 4 measurement ID (G-XXXXXXX). Empty = no analytics tag rendered. */
 export const GA_ID = "G-YQ12B4QNCG";
 
-export const UPDATED = "2026-11-16";
+export const UPDATED = "2026-11-29";
 export const PERSON_ID = `${PAGE_URL}#person`;
 
 /* One canonical spelling of name and title. Do not vary it anywhere. */
