@@ -332,7 +332,7 @@ export function PlaybookSection() {
             onTouchEnd={(e) => { if (touchX.current === null) return; const dx = e.changedTouches[0].clientX - touchX.current; touchX.current = null; if (Math.abs(dx) > 56) go(dx < 0 ? i + 1 : i - 1); }}
           >
             {PLAYBOOK.map((r, k) => (
-              <article key={r.rule} role="tabpanel" id={`pb-panel-${k}`} aria-labelledby={`pb-tab-${k}`} hidden={k !== i} className="rp-pb-panel">
+              <div key={r.rule} role="tabpanel" id={`pb-panel-${k}`} aria-labelledby={`pb-tab-${k}`} hidden={k !== i} className="rp-pb-panel">
                 <span className="rp-pb-ghost" aria-hidden="true">{two(k + 1)}</span>
                 <p className="rp-pb-chapter"><i aria-hidden="true" />{r.chapter}<span>{r.when}</span></p>
                 <h3 className="rp-pb-rule">{r.rule}</h3>
@@ -345,7 +345,7 @@ export function PlaybookSection() {
                   <span>Try this week</span>
                   <p>{r.tryIt}</p>
                 </div>
-              </article>
+              </div>
             ))}
             <div className="rp-pb-foot">
               <span className="rp-pb-pos" aria-live="polite">Rule {i + 1} of {total}</span>

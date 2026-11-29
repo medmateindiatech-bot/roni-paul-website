@@ -522,7 +522,7 @@ export default function RoniPaulHome() {
             </div>
           </div>
           <nav className="rp-foot-col" aria-label="Sections">
-            <h4>On this page</h4>
+            <h2>On this page</h2>
             {NAV.map(([h, l]) => <a key={h} href={h}>{l}</a>)}
             <a href="#speaking">Speaking</a>
             {SHOW_NEWS && <a href="#news">In the news</a>}
@@ -530,13 +530,13 @@ export default function RoniPaulHome() {
             <a href="#contact">Contact</a>
           </nav>
           <nav className="rp-foot-col" aria-label="Essays">
-            <h4>Essays</h4>
+            <h2>Essays</h2>
             {NOTES.map(n => <Link key={n.slug} href={`${PAGE_PATH}/notes/${n.slug}`}>{n.title}</Link>)}
             <Link href={`${PAGE_PATH}/notes`}>All essays →</Link>
             <Link href={`${PAGE_PATH}/facts`}>Facts &amp; sources</Link>
           </nav>
           <nav className="rp-foot-col" aria-label="MedMate">
-            <h4>MedMate</h4>
+            <h2>MedMate</h2>
             <a href={MEDMATE_URL}>medmatepharmacy.com</a>
             <a href={`${MEDMATE_URL}/about`}>About MedMate</a>
             <a href={`${MEDMATE_URL}/contact`}>Contact MedMate</a>
