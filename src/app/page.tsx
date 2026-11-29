@@ -27,7 +27,7 @@ const PERSON = {
   founder: [{ "@type": "Organization", "@id": `${MEDMATE_URL}/#org`, name: COMPANY, url: MEDMATE_URL }],
   hasOccupation: [{ "@type": "Occupation", name: "Health-tech entrepreneur", occupationalCategory: "11-1011.00" }, { "@type": "Occupation", name: "Med-tech entrepreneur", occupationalCategory: "11-1011.00" }],
   knowsAbout: KNOWS_ABOUT.map(k => ({ "@type": "Thing", name: k.name, sameAs: k.url })),
-  alternateName: ["Roni Paul MedMate", "the_roni_paul"],
+  alternateName: ["Roni Paul MedMate", "Rony Paul", "the_roni_paul"],
   subjectOf: { "@id": `${PAGE_URL}#page` },
   knowsLanguage: ["en", "hi", "as"],
   homeLocation: { "@type": "Place", name: `${CITY}, Karnataka, India` },
