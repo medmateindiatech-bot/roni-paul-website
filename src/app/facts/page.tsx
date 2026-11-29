@@ -6,7 +6,7 @@ import { NAME, PAGE_PATH, PAGE_URL, PERSON_ID, SITE_URL, UPDATED } from "../site
 import { PERSON_NODE } from "../schema";
 
 export const metadata: Metadata = {
-  title: "India's pharmacy market in numbers, sourced",
+  title: "How many pharmacies are there in India? The data",
   description: "How many pharmacies India has, government hospitals, post offices, the chemists' strike, prescription rules and chemist margins, each with source and date.",
   alternates: { canonical: `${PAGE_PATH}/facts` },
   openGraph: { type: "article", url: `${PAGE_PATH}/facts`, title: "India's pharmacy market in numbers", description: "Sourced figures on India's pharmacies, with dates and sources.", images: [{ url: "/roni-paul/og/facts.jpg", width: 1200, height: 630 }] },

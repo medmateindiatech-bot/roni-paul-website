@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     siteName: NAME,
     title: `${NAME} · ${DESCRIPTOR} · Founder & CEO, MedMate`,
     description:
-      "The official website of Roni Paul, health-tech entrepreneur from Bengaluru. Founder & CEO of MedMate, the platform where India buys medicine from its neighbourhood pharmacy, delivered in minutes. Bio, essays, talks, photos and press kit.",
+      "Roni Paul, health-tech entrepreneur from Bengaluru, Founder & CEO of MedMate: medicine from your neighbourhood pharmacy. Bio, essays, talks and press kit.",
     images: [{ url: IMG.shareCard, width: 1200, height: 630, alt: `${NAME}, ${DESCRIPTOR}, Founder & CEO of MedMate, ${CITY}` }],
     firstName: "Roni",
     lastName: "Paul",

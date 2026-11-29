@@ -10,11 +10,11 @@ const CSV = "/roni-paul/data/pharmacists-by-state-2021.csv";
 const fmtN = (n: number) => n.toLocaleString("en-IN");
 
 export const metadata: Metadata = {
-  title: "Pharmacists per lakh people, by Indian state",
+  title: { absolute: "How many registered pharmacists in India, by state" },
   description: DESC,
   alternates: { canonical: `${PAGE_PATH}/facts/pharmacists-by-state` },
-  openGraph: { type: "article", url: `${PAGE_PATH}/facts/pharmacists-by-state`, title: "Pharmacists per lakh people, by Indian state", description: DESC, images: [{ url: "/roni-paul/og/pharmacists-by-state.jpg", width: 1200, height: 630 }] },
-  twitter: { card: "summary_large_image", title: "Pharmacists per lakh people, by Indian state", description: DESC, images: ["/roni-paul/og/pharmacists-by-state.jpg"] },
+  openGraph: { type: "article", url: `${PAGE_PATH}/facts/pharmacists-by-state`, title: "How many registered pharmacists in India, by state", description: DESC, images: [{ url: "/roni-paul/og/pharmacists-by-state.jpg", width: 1200, height: 630 }] },
+  twitter: { card: "summary_large_image", title: "How many registered pharmacists in India, by state", description: DESC, images: ["/roni-paul/og/pharmacists-by-state.jpg"] },
 };
 
 export default function PharmacistsByStatePage() {
