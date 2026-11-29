@@ -17,7 +17,10 @@ export default function Analytics() {
   if (!GA_ID) return null;
   return (
     <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      {/* The 179 KB gtag loader waits until the page has loaded, so on slow phones it no longer competes with the hero
+          photo (PageSpeed, 29 Nov 2026). gtag() is defined straight away below, so page views and clicks queue in
+          dataLayer and are sent once the loader arrives. */}
+      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="lazyOnload" />
       <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}',{send_page_view:true});`}</Script>
       <Script id="ga4-clicks" strategy="afterInteractive">{CLICKS}</Script>
     </>
