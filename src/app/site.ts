@@ -28,7 +28,7 @@ export const CITY = "Bengaluru";
 export const LOCATION = "HSR Layout, Bengaluru, Karnataka";
 
 export const CONTACT = {
-  email: "theronipaul@gmail.com",
+  email: "ronipaul@medmatepharmacy.com",
   location: LOCATION,
   companySite: "https://medmatepharmacy.com",
 };

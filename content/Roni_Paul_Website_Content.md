@@ -472,7 +472,7 @@ Email the address on this page or message him on LinkedIn. He speaks on pharmacy
 
 Press, speaking, partnerships, or a pharmacy that wants to talk.
 
-- Email: theronipaul@gmail.com
+- Email: ronipaul@medmatepharmacy.com
 - LinkedIn: https://www.linkedin.com/in/the-roni-paul
 - Instagram: https://www.instagram.com/the_roni_paul
 - Company: MedMate (https://medmatepharmacy.com)
