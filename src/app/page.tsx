@@ -23,8 +23,8 @@ const PERSON = {
   jobTitle: "Founder & CEO",
   description:
     "Indian health-tech and med-tech entrepreneur from Assam, based in Bengaluru; founder and CEO of MedMate. MedMate is the platform where people buy medicine from their neighbourhood pharmacy, delivered in minutes.",
-  worksFor: { "@type": "Organization", "@id": `${MEDMATE_URL}#org`, name: COMPANY, legalName: COMPANY_LEGAL, url: MEDMATE_URL },
-  founder: [{ "@type": "Organization", "@id": `${MEDMATE_URL}#org`, name: COMPANY, url: MEDMATE_URL }],
+  worksFor: { "@type": "Organization", "@id": `${MEDMATE_URL}/#org`, name: COMPANY, legalName: COMPANY_LEGAL, url: MEDMATE_URL },
+  founder: [{ "@type": "Organization", "@id": `${MEDMATE_URL}/#org`, name: COMPANY, url: MEDMATE_URL }],
   hasOccupation: [{ "@type": "Occupation", name: "Health-tech entrepreneur", occupationalCategory: "11-1011.00" }, { "@type": "Occupation", name: "Med-tech entrepreneur", occupationalCategory: "11-1011.00" }],
   knowsAbout: KNOWS_ABOUT.map(k => ({ "@type": "Thing", name: k.name, sameAs: k.url })),
   alternateName: ["Roni Paul MedMate", "the_roni_paul"],
@@ -125,7 +125,7 @@ const NEWS_LIST = {
 
 const ORG = {
   "@type": "Organization",
-  "@id": `${MEDMATE_URL}#org`,
+  "@id": `${MEDMATE_URL}/#org`,
   name: COMPANY,
   legalName: COMPANY_LEGAL,
   url: MEDMATE_URL,

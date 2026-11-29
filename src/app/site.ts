@@ -82,6 +82,6 @@ export const KNOWS_ABOUT = [
   { name: "Assam", url: "https://en.wikipedia.org/wiki/Assam" },
 ];
 /* MedMate (the company) public profiles. */
-export const COMPANY_SAMEAS = ["https://www.instagram.com/medmateonlinepharmacy"];
+export const COMPANY_SAMEAS = ["https://www.instagram.com/medmateonlinepharmacy", "https://www.linkedin.com/company/medmateonlinepharmacy"];
 export const COMPANY_FOUNDED = "2026-07-14";
 export const COMPANY_ADDRESS = { "@type": "PostalAddress", streetAddress: "2nd Floor, No 190/108/2, Lakedew Residency, Haralur Main Road", addressLocality: "Bengaluru", addressRegion: "Karnataka", postalCode: "560102", addressCountry: "IN" };
