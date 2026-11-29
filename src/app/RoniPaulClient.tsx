@@ -590,7 +590,7 @@ export default function RoniPaulClient() {
             <figure className="rp-hero-media">
               <div className="rp-photo">
                 {/* Served at its plain URL (55 KB) so the on-page photo, the schema image and the search thumbnail are the same file. */}
-                <Image src={IMG.headshot} alt="Roni Paul, Founder & CEO of MedMate, photographed in Bengaluru" width={820} height={880} priority unoptimized />
+                <Image src={IMG.headshot} alt="Roni Paul, Founder & CEO of MedMate, photographed in Bengaluru" width={820} height={880} priority fetchPriority="high" loading="eager" unoptimized />
               </div>
               <figcaption className="rp-photo-cap">
                 <b>Roni Paul</b>
