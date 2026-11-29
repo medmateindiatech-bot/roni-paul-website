@@ -1,4 +1,4 @@
-import RoniPaulClient from "./RoniPaulClient";
+import RoniPaulHome from "./RoniPaulHome";
 import { FAQ } from "./faq";
 import { NEWS, PHOTOS, PHOTO_LICENCE, TALKS, youtubeId } from "./media";
 import { NOTES } from "./notes";
@@ -156,7 +156,7 @@ export default function RoniPaulPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(GRAPH) }} />
-      <RoniPaulClient />
+      <RoniPaulHome />
     </>
   );
 }

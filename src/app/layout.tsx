@@ -8,7 +8,8 @@ import { CITY, DESCRIPTOR, IMG, NAME, NAME_TITLE, PAGE_PATH, SITE_URL, VERIFICAT
 /* Self-hosted via next/font: no render-blocking Google Fonts stylesheet, files preloaded, swap on. */
 const fraunces = Fraunces({ subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz"], variable: "--font-fraunces", display: "swap" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono", display: "swap" });
+// Small labels only: not preloaded, so it does not compete with the hero photo on slow connections.
+const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono", display: "swap", preload: false });
 
 export const viewport = { themeColor: "#0B0F0D" };
 
