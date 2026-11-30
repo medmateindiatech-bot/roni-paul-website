@@ -40,7 +40,7 @@ export const TALKS: Talk[] = [
   },
   {
     url: "",
-    title: "The ₹200 crore challenge: building in public",
+    title: "Building MedMate in public",
     venue: "Instagram Reel series",
     kind: "Reel",
     year: "2026",
@@ -77,7 +77,6 @@ export const PHOTOS: Photo[] = [
   { src: "/roni-paul/roni-paul-founder-medmate-bengaluru.jpg", alt: "Roni Paul, founder and CEO of MedMate, photographed in Bengaluru", cap: "Founder, MedMate", ratio: "natural", w: 820, h: 880 },
   { src: "/roni-paul/gallery/roni-paul-at-india-pharma-channel-with-bdcda-president.jpg", alt: "Roni Paul and a MedMate team member with Mr. B. Thirunavukkarasu, President of BDCDA, at India Pharma Channel", cap: "At India Pharma Channel", ratio: "natural", w: 1050, h: 704 },
   { src: "/roni-paul/gallery/roni-paul-think-big-build-louder.jpg", alt: "Roni Paul, founder of MedMate, building in public: Think big. Build louder.", cap: "Think big. Build louder.", ratio: "portrait", w: 1080, h: 1350 },
-  { src: "/roni-paul/gallery/roni-paul-magic-of-thinking-big-200-cr.jpg", alt: "Roni Paul reading The Magic of Thinking Big: read about big, I'm building it, ₹200 Cr, out loud", cap: "₹200 Cr, out loud", ratio: "portrait", w: 1080, h: 1350 },
   { src: "/roni-paul/gallery/roni-paul-speaking-on-stage-portrait.jpg", alt: "Roni Paul, founder of MedMate, speaking on stage at a college talk in Bengaluru", cap: "On stage", ratio: "natural", w: 1066, h: 1600 },
   { src: "/roni-paul/gallery/roni-paul-presenting-with-headset-mic.jpg", alt: "Roni Paul, founder of MedMate, presenting with a headset mic, slides on screen behind him", cap: "Presenting", ratio: "natural", w: 1600, h: 1066 },
   { src: "/roni-paul/gallery/roni-paul-arriving-at-college-talk.jpg", alt: "Roni Paul, founder of MedMate, arriving with his team for a college talk in Bengaluru", cap: "Arriving for the talk", ratio: "natural", w: 924, h: 1000 },
@@ -97,14 +96,14 @@ export const BANNER = {
   kicker: "Building in public",
   line1: "You're watching it",
   line2: "get built in real time.",
-  sub: "The ₹200 Crore Challenge: a Reel a day for 730 days, since 17 July 2026. What shipped, what broke, what pharmacy owners actually said. Follow along on Instagram.",
+  sub: "A Reel a day about building MedMate: what shipped, what broke, what pharmacy owners actually said. Follow along on Instagram.",
 };
 
 /* Photo licence shown in the press kit and in ImageObject schema. */
 export const PHOTO_LICENCE = {
   creditText: "Courtesy Roni Paul / MedMate",
   license: "https://creativecommons.org/licenses/by-nd/4.0/",
-  acquireLicensePage: "/roni-paul#press",
+  acquireLicensePage: "/press",
 };
 
 /* ------------------------------------------------------------
@@ -119,14 +118,12 @@ export type NewsItem = {
 };
 
 export const NEWS: NewsItem[] = [
-  { date: "2026-07-17", outlet: "Instagram", title: "The ₹200 Crore Challenge begins: a build-in-public Reel every day for 730 days", url: "https://www.instagram.com/the_roni_paul", kind: "Own channel" },
   // { date: "2026-10-15", outlet: "YourStory", title: "…", url: "https://…", kind: "Press" },
 ];
 
 /* Lines that scroll in the ticker under the hero. */
 export const TICKER = [
   "The customer didn't leave the chemist. They moved.",
-  "Namma means ours.",
   "It's not a discipline problem. It's a tooling problem.",
   "Three companies. Seven years. One lifelong business.",
   "Leave for something, not from something.",

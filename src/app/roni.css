@@ -1016,3 +1016,21 @@ body:has(.rp-root) { background: #0B0F0D; }
 
 /* official-website line in the footer */
 .rp-foot-official { margin-top: 10px; font-size: 13px; line-height: 1.55; color: var(--ink-3); max-width: 34ch; }
+
+/* ---- Nov 2026 home cleanup: About merged into the journey, speaking without the facts box, gallery downloads ---- */
+.rp-journey .rp-sec-sub a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.rp-journey-quote { grid-column: 2; margin-top: 8px; max-width: 760px; }
+.rp-speak { grid-template-columns: 1fr; max-width: 820px; }
+.rp-speak-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.rp-lb-dl { margin-top: 10px; align-self: flex-start; font-family: var(--mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); text-decoration: none; border: 1px solid rgba(217,166,72,.55); border-radius: 999px; padding: 7px 14px; }
+.rp-lb-dl:hover { background: rgba(217,166,72,.12); }
+/* /press page */
+.rp-press-page .rp-press { margin-top: 28px; }
+.rp-press-lower { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; margin-top: 24px; align-items: start; }
+.rp-press-contact { margin-top: 14px; font-size: 14.5px; color: rgba(255,255,255,.8); }
+.rp-press-contact a { color: var(--gold); }
+@media (max-width: 900px) { .rp-press-lower { grid-template-columns: 1fr; } }
+/* hero: the one-sentence summary is now the hero's only supporting line */
+.rp-hero-sub.rp-hero-summary { margin-top: 18px; font-size: 18px; color: var(--ink-2); }
+@media (max-width: 900px) { .rp-journey-quote { grid-column: auto; } }
+@media (max-width: 768px) { .rp-hero-sub.rp-hero-summary { font-size: 16px; margin-top: 12px; } }

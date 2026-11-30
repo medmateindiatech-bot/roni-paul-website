@@ -238,7 +238,7 @@ export function GallerySection() {
               <button type="button" aria-label="Scroll photos right" onClick={() => nudge(1)}>›</button>
             </div>
           </div>
-          <p className="rp-sec-sub rp-gallery-sub">Press-usable photographs. Tap any image to view it large; download from the press kit.</p>
+          <p className="rp-sec-sub rp-gallery-sub">Tap any photo to view it large and download it. Free to use with credit.</p>
         </div>
       </div>
       <div className="rp-strip-wrap">
@@ -266,6 +266,7 @@ export function GallerySection() {
             <figcaption>
               <span className="rp-lb-title"><b>{PHOTOS[open].cap}</b><span>{open + 1} / {PHOTOS.length}</span></span>
               <span className="rp-lb-alt">{PHOTOS[open].alt}</span>
+              <a className="rp-lb-dl" href={PHOTOS[open].src} download={`Roni-Paul-${String(open + 1).padStart(2, "0")}.jpg`}>Download ↓</a>
             </figcaption>
           </figure>
           <button type="button" className="rp-lb-nav is-next" aria-label="Next" onClick={(e) => { e.stopPropagation(); step(1); }}>›</button>
@@ -307,7 +308,6 @@ export function PlaybookSection() {
           </div>
           <div className="rp-pb-intro">
             <p className="rp-sec-sub">{PLAYBOOK_SUB}</p>
-            <p className="rp-pb-tally"><b>7</b> years <i aria-hidden="true" /> <b>3</b> companies <i aria-hidden="true" /> <b>7</b> rules</p>
           </div>
         </div>
 
@@ -336,7 +336,6 @@ export function PlaybookSection() {
                 <span className="rp-pb-ghost" aria-hidden="true">{two(k + 1)}</span>
                 <p className="rp-pb-chapter"><i aria-hidden="true" />{r.chapter}<span>{r.when}</span></p>
                 <h3 className="rp-pb-rule">{r.rule}</h3>
-                <p className="rp-pb-story">{r.story}</p>
                 <blockquote className="rp-pb-quote">
                   <p>&ldquo;{r.lesson}&rdquo;</p>
                   <cite>Roni Paul</cite>

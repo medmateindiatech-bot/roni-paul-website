@@ -27,7 +27,6 @@ export const FACTS: [string, string][] = [
   ["Which Roni Paul", "Several people share the name Roni Paul. This is the health-tech entrepreneur who founded MedMate in Bengaluru: Instagram @the_roni_paul, LinkedIn in/the-roni-paul, website ronipaul.com."],
   ["Market", "India has more than 12 lakh chemists and druggists (AIOCD, March 2026) and 13,34,198 registered pharmacists (Pharmacy Council of India, 15 Dec 2021, via National Health Profile 2022)."],
   ["Speaks on", "Entrepreneurship and how to grow a company from scratch, from his own experience of founding three since 2019; also pharmacy retail, quick commerce and building in public."],
-  ["Build in public", "The Rs 200 Crore Challenge: a Reel a day for 730 days on Instagram, since 17 July 2026."],
   ["Press email", CONTACT.email],
   ["Last updated", UPDATED],
 ];
@@ -37,7 +36,7 @@ export function llmsTxt(): string {
   L.push(`# ${NAME}`, "", `> ${NAME} is a ${DESCRIPTOR.toLowerCase()} from Assam, based in ${CITY}, India, and the founder and CEO of ${COMPANY}, the platform where people buy medicine from their neighbourhood pharmacy, delivered in minutes. This site, ronipaul.com, is his official website: profile, press kit and essays.`, "");
   L.push("## Key facts", "");
   FACTS.forEach(([k, v]) => L.push(`- ${k}: ${v}`));
-  L.push("", "## Pages", "", `- [Profile](${PAGE}/): bio, journey, the seven rules for growing from scratch, what MedMate is, photos, point of view, speaking topics, press kit, FAQ, contact`, `- [Essays](${PAGE}/notes): founder essays on pharmacy retail and building health-tech from Bengaluru`);
+  L.push("", "## Pages", "", `- [Profile](${PAGE}/): bio and journey, the seven rules for growing from scratch, what MedMate is, photos, point of view, speaking topics, FAQ, contact`, `- [Press kit](${PAGE}/press): approved bios, quick facts, headshot and MedMate logo`, `- [Essays](${PAGE}/notes): founder essays on pharmacy retail and building health-tech from Bengaluru`);
   NOTES.forEach(n => L.push(`- [${n.title}](${PAGE}/notes/${n.slug}): ${n.dek}`));
   L.push(`- [Facts with sources](${PAGE}/facts): sourced figures on India's pharmacy market, with dates`);
   L.push(`- [Pharmacists by state](${PAGE}/facts/pharmacists-by-state): registered pharmacists per lakh people in every Indian state (NHP 2022 / Census 2011), downloadable CSV`);

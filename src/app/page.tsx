@@ -44,7 +44,7 @@ const PROFILE_PAGE = {
   name: `${NAME}, Founder & CEO, ${COMPANY}`,
   mainEntity: { "@id": PERSON_ID },
   dateModified: UPDATED,
-  speakable: { "@type": "SpeakableSpecification", cssSelector: [".rp-hero-lede", ".rp-lead"] },
+  speakable: { "@type": "SpeakableSpecification", cssSelector: [".rp-hero-lede", ".rp-hero-summary"] },
   inLanguage: "en-IN",
   primaryImageOfPage: { "@id": `${PAGE_URL}#headshot` },
   image: { "@id": `${PAGE_URL}#headshot` },
@@ -109,7 +109,7 @@ const PLAYBOOK_LIST = {
   description: PLAYBOOK_SUB,
   url: `${PAGE_URL}/notes/${PLAYBOOK_SLUG}`,
   numberOfItems: PLAYBOOK.length,
-  itemListElement: PLAYBOOK.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.rule, description: `${r.story} ${r.lesson}` })),
+  itemListElement: PLAYBOOK.map((r, i) => ({ "@type": "ListItem", position: i + 1, name: r.rule, description: r.lesson })),
 };
 
 const NEWS_LIST = {

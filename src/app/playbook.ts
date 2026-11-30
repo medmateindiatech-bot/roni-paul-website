@@ -22,7 +22,7 @@ export type Rule = {
 export const PLAYBOOK_SLUG = "how-to-grow-from-scratch";
 export const PLAYBOOK_TITLE = "How to grow from scratch";
 export const PLAYBOOK_SUB =
-  "Roni speaks on entrepreneurship the way he has lived it. Three companies since 2019: one closed, one he still runs, one he is building in public. Each chapter left a rule.";
+  "Each chapter of the journey above left a rule. Here they are in one line each, with something to try this week; the full stories are in the essay.";
 export const PLAYBOOK_FOR = ["Students choosing their own path", "First-time founders", "Founders starting again", "Family-business kids"];
 
 export const PLAYBOOK: Rule[] = [
@@ -87,11 +87,11 @@ export const PLAYBOOK: Rule[] = [
     tryIt: "Spend one morning watching a customer do the job you want to improve. Do not pitch. Count what they do twice.",
   },
   {
-    chapter: "The ₹200 Crore Challenge",
-    when: "Daily since 17 July 2026",
+    chapter: "Building in public",
+    when: "Since July 2026",
     rule: "Show the work every day.",
     story:
-      "He is building MedMate in public: one Reel a day for 730 days, showing what ships, what breaks and what pharmacy owners say along the way.",
+      "He is building MedMate in public: one Reel a day, showing what ships, what breaks and what pharmacy owners say along the way.",
     lesson:
       "One true sentence about the day, on camera. It is the most useful management tool I have found, because it forces the day to have had a point.",
     tryIt: "Post one true sentence about today's work. Then do it again tomorrow.",

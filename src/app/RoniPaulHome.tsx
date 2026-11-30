@@ -3,27 +3,16 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FAQ } from "./faq";
-import { BannerLoop, CopyButton, GallerySection, PlaybookSection, RevealOnScroll, RotatingRole, SiteNav, StatNumber, TalksSection, Ticker } from "./HomeIslands";
+import { GallerySection, PlaybookSection, RevealOnScroll, RotatingRole, SiteNav, StatNumber, TalksSection, Ticker } from "./HomeIslands";
 import { NAV, SHOW_NEWS, SHOW_TALKS, num } from "./home-shared";
-import { BANNER, NEWS, PHOTOS, PHOTO_LICENCE, ROLES, TALKS, TICKER, youtubeId } from "./media";
+import { NEWS } from "./media";
 import { NOTES, fmt } from "./notes";
-import { PLAYBOOK, PLAYBOOK_FOR, PLAYBOOK_SLUG, PLAYBOOK_SUB } from "./playbook";
-import { CONTACT, IMG, INSTAGRAM, LINKEDIN, MEDMATE_URL, NAME_TITLE, PAGE_PATH, SOCIAL, UPDATED } from "./site";
+import { CONTACT, IMG, LINKEDIN, MEDMATE_URL, NAME_TITLE, PAGE_PATH, SOCIAL, UPDATED } from "./site";
 
-
-const BIOS = {
-  oneLine:
-    "Roni Paul is a health-tech entrepreneur from Assam, based in Bengaluru, and the founder and CEO of MedMate, the platform where people buy medicine from their neighbourhood pharmacy, delivered in minutes. It is his third company since 2019.",
-  short:
-    "Roni Paul is a health-tech, med-tech and healthcare entrepreneur from Assam, based in Bengaluru, and the founder and CEO of MedMate, a platform where India's neighbourhood pharmacies sell medicine online and MedMate delivers it in minutes. Raised in a family that runs a pharmacy, a drug-distribution business and a diagnostic centre, he studied medicine abroad and left medical school to build companies. MedMate is his third since 2019.",
-  long:
-    "Roni Paul is a health-tech, med-tech and healthcare entrepreneur from Assam, based in Bengaluru, and the founder and CEO of MedMate, the platform where people buy medicine from their neighbourhood pharmacy and MedMate delivers it in minutes.\n\nHe grew up inside the medicine business. His father and uncle run a pharmacy, a drug-distribution operation and a diagnostic centre, and from childhood he watched how a chemist buys, stocks, prices and sells, and where the money leaks. He went abroad to study medicine and, around 2019, left medical school to build companies instead. His first was a hospitality business launched into Covid, an industry the pandemic then took apart twice. He moved to Bengaluru and joined a healthcare startup as Chief Operating Officer, working with hospitals and as a partner in the business, then founded a media agency that he continues to run.\n\nMedMate is his third company, and the one he has been preparing for his whole life. India's neighbourhood pharmacies are losing customers to apps that will never know their names. Not because the shops are worse, but because they have no software and no delivery. MedMate gives them both: pharmacy management software, doctor e-prescriptions, delivery and distribution, on one platform.\n\nHe writes and speaks on entrepreneurship and how to grow a company from scratch, drawing on his own experience, and on pharmacy retail, quick commerce, founder-market fit and building health-tech from Bengaluru for the rest of India.",
-};
 
 const STATS = [
   { n: "3", l: "companies founded", s: "since 2019" },
   { n: "7", l: "years as a founder", s: "one lifelong business" },
-  { n: "Minutes", l: "delivery time", s: "from the chemist next door" },
   { n: "12 lakh+", l: "chemists in India", s: "the shops MedMate is built for" },
   { n: "1", l: "platform", s: "software · e-prescription · delivery · distribution" },
 ];
@@ -70,7 +59,7 @@ const JOURNEY = [
 const CAPABILITIES = [
   { k: "Software", t: "Pharmacy management software", d: "Billing, live stock and expiry, and an online store the shop owns. The chemist's whole counter, in one place." },
   { k: "Doctors", t: "Doctor e-prescription", d: "Digital prescriptions that flow straight from the clinic to the pharmacy, so the order is right before it is packed." },
-  { k: "Delivery", t: "Delivery in minutes", d: "A customer orders from the chemist next door and a MedMate rider brings it home. The shop keeps the customer." },
+  { k: "Delivery", t: "Delivery in minutes", d: "A customer orders from the chemist next door and a MedMate rider brings it home, with live tracking." },
   { k: "Distribution", t: "Distribution", d: "Stock moves from distributor to shop on the same platform, so the pharmacy is never the one left holding the gap." },
 ];
 
@@ -84,41 +73,20 @@ const BELIEFS = [
     d: "Pharmacies lose margin to expiry, dead stock and guesswork ordering. Not because owners are careless, but because they are running today's volumes on yesterday's systems.",
   },
   {
-    q: "Namma means ours.",
-    d: "The neighbourhood pharmacy is infrastructure. Quick-commerce giants can buy attention; they cannot buy thirty years of trust. Our job is to make sure that trust has software behind it.",
-  },
-  {
     q: "Health-tech should be built from behind the counter.",
     d: "Most health-tech is built for the pharmacy from the outside. I grew up inside one. The best products in this space will come from people who have felt the register not balance.",
   },
 ];
 
 const TOPICS = [
-  "Entrepreneurship: how to grow from scratch, from his own experience",
+  "Entrepreneurship: how to grow from scratch",
   "Why India's pharmacies are losing to apps, and how they win back",
   "Quick commerce vs. the neighbourhood chemist",
-  "Founder-market fit: building the business you grew up in",
   "Leaving medical school to build companies",
-  "Health-tech from Bengaluru for the rest of India",
-  "Digital prescriptions, e-pharmacy rules and the Indian clinic",
-  "Building in public: a founder's first 100 days",
-];
+  "Digital prescriptions and e-pharmacy rules",
+]
 
 
-const FACTS: [string, string][] = [
-  ["Name", "Roni Paul (spelled R-O-N-I)"],
-  ["Official website", "ronipaul.com"],
-  ["Title", "Founder & CEO, MedMate"],
-  ["Company (legal)", "Medmate India Technology Private Limited"],
-  ["From", "Assam, India"],
-  ["Based in", CONTACT.location],
-  ["Descriptor", "Health-tech entrepreneur (use this phrase; 'serial entrepreneur' only as a secondary)"],
-  ["Background", "Pharmacy & distribution family · medical-school background · serial founder"],
-  ["Companies", "Three founded since 2019; MedMate is the third"],
-  ["Sectors", "Health-tech · pharmacy retail · quick commerce · healthcare SaaS"],
-  ["Speaks on", "Entrepreneurship and growing from scratch · pharmacy retail · quick commerce · building in public"],
-  ["Available for", "Podcasts · panels · guest columns · campus talks · press comment"],
-];
 
 export default function RoniPaulHome() {
   return (
@@ -134,17 +102,13 @@ export default function RoniPaulHome() {
               <p className="rp-kicker"><RotatingRole /><span className="rp-kicker-sep">·</span>Bengaluru</p>
               <h1 className="rp-h1">Roni Paul</h1>
               <p className="rp-hero-lede">
-                The platform where India buys medicine from <em>its neighbourhood pharmacy,</em> delivered in minutes.
+                Building the platform where India buys medicine from <em>its neighbourhood pharmacy,</em> delivered in minutes.
               </p>
-              <p className="rp-hero-sub">
-                Raised in a pharmacy family. Studied medicine. Seven years and three companies later,
-                building the business he has known his whole life.
-              </p>
-              <p className="rp-hero-summary">
-                Roni Paul is a health-tech and healthcare entrepreneur from Assam, based in Bengaluru, and the founder &amp; CEO of MedMate.
+              <p className="rp-hero-sub rp-hero-summary">
+                Roni Paul is a health-tech entrepreneur from Assam, based in Bengaluru, and the founder &amp; CEO of MedMate: his third company, and the business he grew up in.
               </p>
               <div className="rp-cta-row">
-                <a href="#press" className="rp-btn rp-btn-dark">Press kit</a>
+                <Link href={`${PAGE_PATH}/press`} className="rp-btn rp-btn-dark">Press kit</Link>
                 {SHOW_TALKS
                   ? <a href="#talks" className="rp-btn rp-btn-ghost"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" /></svg> Watch Roni speak</a>
                   : <a href="#writing" className="rp-btn rp-btn-ghost">Read the essays</a>}
@@ -191,51 +155,19 @@ export default function RoniPaulHome() {
           </div>
         </section>
 
-        {/* ------------------------------------------------ ABOUT */}
-        <section id="about" className="rp-sec">
-          <div className="rp-wrap rp-about">
-            <div className="rp-sec-head rp-reveal">
-              <p className="rp-eyebrow">{num("about")} · About</p>
-              <h2 className="rp-h2">The short version</h2>
-            </div>
-            <div className="rp-about-body rp-reveal">
-              <p className="rp-lead">
-                Roni Paul is a health-tech, med-tech and healthcare entrepreneur from Assam, now based in Bengaluru. He grew
-                up inside the medicine business: his father and uncle run a pharmacy, a drug-distribution operation
-                and a diagnostic centre, so he watched from childhood how a chemist buys, stocks, prices and sells,
-                and where the money actually leaks.
-              </p>
-              <p>
-                He went abroad to study medicine and left medical school to build companies instead. That was
-                around 2019. His first was a hospitality business launched into Covid, an industry the pandemic then
-                took apart twice. He moved to Bengaluru, joined a healthcare startup as Chief Operating Officer,
-                working with hospitals and as a partner in the business, and then founded a media agency that he
-                still runs.
-              </p>
-              <p>
-                MedMate is his third company, and the one he has been preparing for his whole life. India&apos;s
-                neighbourhood pharmacies are losing customers to apps that will never know their names. Not
-                because the shops are worse, but because they have no software and no delivery. MedMate gives
-                them both. He writes about it here: on{" "}
-                <Link href={`${PAGE_PATH}/notes/the-money-that-dies-on-the-shelf`}>pharmacy expiry losses in India</Link>, on{" "}
-                <Link href={`${PAGE_PATH}/notes/the-customer-who-moved`}>quick commerce versus the neighbourhood chemist</Link>, and on{" "}
-                <Link href={`${PAGE_PATH}/notes/why-i-left-medical-school`}>leaving medical school to build companies</Link>.
-              </p>
-              <blockquote className="rp-quote">
-                <p>&ldquo;Your shop has looked after this neighbourhood for years. Somebody should look after your shop now.&rdquo;</p>
-                <cite>Roni Paul, to Bengaluru&apos;s chemists</cite>
-              </blockquote>
-            </div>
-          </div>
-        </section>
-
         {/* ------------------------------------------------ JOURNEY */}
-        <section id="journey" className="rp-sec rp-sec-dark">
+        <section id="about" className="rp-sec rp-sec-dark">
           <div className="rp-wrap rp-journey">
             <div className="rp-sec-head rp-reveal">
-              <p className="rp-eyebrow">{num("journey")} · Journey</p>
+              <p className="rp-eyebrow">{num("about")} · About</p>
               <h2 className="rp-h2">Seven years, three companies, one lifelong business</h2>
-              <p className="rp-sec-sub">Every company taught something the next one needed. This is the record, in order.</p>
+              <p className="rp-sec-sub">
+                India&apos;s neighbourhood pharmacies are losing customers to apps, not because the shops are worse but because they have no
+                software and no delivery. MedMate gives them both, and every chapter below led to it. He writes about it in{" "}
+                <Link href={`${PAGE_PATH}/notes/the-money-that-dies-on-the-shelf`}>pharmacy expiry losses</Link>,{" "}
+                <Link href={`${PAGE_PATH}/notes/the-customer-who-moved`}>quick commerce versus the chemist</Link> and{" "}
+                <Link href={`${PAGE_PATH}/notes/why-i-left-medical-school`}>why he left medical school</Link>.
+              </p>
             </div>
             <ol className="rp-timeline">
               {JOURNEY.map((j, i) => (
@@ -247,29 +179,14 @@ export default function RoniPaulHome() {
                 </li>
               ))}
             </ol>
+            <blockquote className="rp-quote rp-journey-quote rp-reveal">
+              <p>&ldquo;Your shop has looked after this neighbourhood for years. Somebody should look after your shop now.&rdquo;</p>
+              <cite>Roni Paul, to Bengaluru&apos;s chemists</cite>
+            </blockquote>
           </div>
         </section>
 
         <PlaybookSection />
-
-        {/* ------------------------------------------------ BUILDING IN PUBLIC BANNER */}
-        <section className="rp-banner" aria-label="Building in public">
-          <div className="rp-banner-media" aria-hidden="true">
-            <Image src={BANNER.src} alt={BANNER.alt} width={BANNER.w} height={BANNER.h} sizes="(max-width: 900px) 100vw, 55vw" className="rp-banner-img" />
-            {BANNER.video?.mp4 && <BannerLoop />}
-            <div className="rp-banner-shade" />
-            <span className="rp-banner-live"><i />Behind the scenes</span>
-          </div>
-          <div className="rp-banner-in rp-reveal">
-            <p className="rp-banner-k"><i />{BANNER.kicker}</p>
-            <h2 className="rp-banner-h">{BANNER.line1}<br /><em>{BANNER.line2}</em></h2>
-            <p className="rp-banner-sub">{BANNER.sub}</p>
-            <a href={INSTAGRAM.url} target="_blank" rel="noopener noreferrer" className="rp-btn rp-btn-gold rp-banner-cta">
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
-              Follow {INSTAGRAM.handle}
-            </a>
-          </div>
-        </section>
 
         {/* ------------------------------------------------ MEDMATE */}
         <section id="medmate" className="rp-sec">
@@ -278,8 +195,8 @@ export default function RoniPaulHome() {
               <p className="rp-eyebrow">{num("medmate")} · What he is building</p>
               <h2 className="rp-h2">MedMate</h2>
               <p className="rp-sec-sub">
-                A platform where people buy medicine from their neighbourhood pharmacy and MedMate delivers it in
-                minutes. The shop keeps the customer. MedMate does everything else.
+                A platform where people buy medicine from their neighbourhood pharmacy, delivered in minutes. The shop
+                keeps the customer; MedMate does everything else. Launching soon in Bengaluru.
               </p>
             </div>
             <div className="rp-cards">
@@ -291,7 +208,7 @@ export default function RoniPaulHome() {
                 </div>
               ))}
             </div>
-            <p className="rp-medmate-cta rp-reveal"><a href={MEDMATE_URL} className="rp-btn rp-btn-dark">Visit medmatepharmacy.com →</a></p>
+            <p className="rp-medmate-cta rp-reveal"><a href={MEDMATE_URL} className="rp-btn rp-btn-dark">Visit MedMate Pharmacy →</a></p>
           </div>
         </section>
 
@@ -304,7 +221,7 @@ export default function RoniPaulHome() {
             <div className="rp-sec-head rp-reveal">
               <p className="rp-eyebrow">{num("pov")} · Point of view</p>
               <h2 className="rp-h2">What he believes</h2>
-              <p className="rp-sec-sub">Four positions he will defend on any stage. Quote freely.</p>
+              <p className="rp-sec-sub">Three positions he will defend on any stage. Quote freely.</p>
             </div>
             <div className="rp-beliefs">
               {BELIEFS.map((b, i) => (
@@ -325,25 +242,13 @@ export default function RoniPaulHome() {
               <p className="rp-eyebrow">{num("speaking")} · Speaking &amp; media</p>
               <h2 className="rp-h2">Topics he speaks on</h2>
               <p className="rp-sec-sub">
-                Plain-spoken, from behind the counter. Available for podcasts, panels, guest columns, campus talks
-                and press comment on pharmacy retail and Indian health-tech.
+                Plain-spoken, from behind the counter: podcasts, panels, campus talks and press comment.
               </p>
               <ul className="rp-topics">
                 {TOPICS.map(t => <li key={t}>{t}</li>)}
               </ul>
-              <Link href="/speaking" className="rp-btn rp-btn-dark">Invite Roni to speak →</Link>
+              <p className="rp-speak-ctas"><Link href={`${PAGE_PATH}/speaking`} className="rp-btn rp-btn-dark">Invite Roni to speak →</Link> <Link href={`${PAGE_PATH}/press`} className="rp-btn rp-btn-ghost">Press kit: bios, facts, photos</Link></p>
             </div>
-            <aside className="rp-facts rp-reveal" aria-label="Quick facts for journalists">
-              <h3 className="rp-facts-h">Quick facts for journalists</h3>
-              <dl>
-                {FACTS.map(([k, v]) => (
-                  <div key={k} className="rp-fact">
-                    <dt>{k}</dt>
-                    <dd>{v}</dd>
-                  </div>
-                ))}
-              </dl>
-            </aside>
           </div>
         </section>
 
@@ -396,66 +301,6 @@ export default function RoniPaulHome() {
           </div>
         </section>}
 
-        {/* ------------------------------------------------ PRESS KIT */}
-        <section id="press" className="rp-sec rp-sec-dark">
-          <div className="rp-wrap">
-            <div className="rp-sec-head rp-reveal">
-              <p className="rp-eyebrow">{num("press")} · Press kit</p>
-              <h2 className="rp-h2">Everything you need to write about Roni</h2>
-              <p className="rp-sec-sub">Approved bios in three lengths, a print-ready headshot and the MedMate logo. Copy, download, publish.</p>
-            </div>
-
-            <div className="rp-press">
-              <div className="rp-bios rp-reveal">
-                {([
-                  ["One line", BIOS.oneLine],
-                  ["50 words", BIOS.short],
-                  ["Full bio", BIOS.long],
-                ] as [string, string][]).map(([k, v]) => (
-                  <div key={k} className="rp-bio">
-                    <div className="rp-bio-head">
-                      <span className="rp-bio-k">{k}</span>
-                      <CopyButton text={v} />
-                    </div>
-                    {v.split("\n\n").map((para, i) => <p key={i}>{para}</p>)}
-                  </div>
-                ))}
-              </div>
-
-              <div className="rp-assets rp-reveal">
-                <a className="rp-asset" href={IMG.headshot} download="Roni-Paul-Founder-MedMate-headshot.jpg">
-                  <Image src={IMG.headshot} alt="Roni Paul, Founder & CEO of MedMate, press headshot" width={820} height={880} sizes="(max-width: 1024px) 90vw, 380px" />
-                  <span className="rp-asset-meta"><b>Headshot</b><span>JPG · 820×880 · {PHOTO_LICENCE.creditText}</span></span>
-                  <span className="rp-arrow">Download ↓</span>
-                </a>
-                <div className="rp-asset rp-asset-more">
-                  <b>More photos <span className="rp-asset-count">{PHOTOS.length} photos · scroll</span></b>
-                  <ul>
-                    {PHOTOS.map((ph, i) => (
-                      <li key={ph.src}><a href={ph.src} download={`Roni-Paul-${String(i + 1).padStart(2, "0")}.jpg`}>{ph.cap} <span>↓</span></a></li>
-                    ))}
-                  </ul>
-                </div>
-                <a className="rp-asset rp-asset-logo" href={IMG.logoLight} download="MedMate-logo.png">
-                  <span className="rp-asset-logo-box"><Image src={IMG.logoLight} alt="MedMate logo" width={501} height={162} /></span>
-                  <span className="rp-asset-meta"><b>MedMate logo</b><span>PNG · light background</span></span>
-                  <span className="rp-arrow">Download ↓</span>
-                </a>
-                <div className="rp-asset rp-asset-rules">
-                  <b>Style notes</b>
-                  <ul>
-                    <li>Write &ldquo;Roni Paul&rdquo;, first reference; &ldquo;Roni&rdquo; after.</li>
-                    <li>Descriptor: &ldquo;health-tech entrepreneur&rdquo;. Title: Founder &amp; CEO, MedMate. Write &ldquo;MedMate&rdquo; with both capitals, one word.</li>
-                    <li>Say &ldquo;studied medicine&rdquo; or &ldquo;left medical school&rdquo;, not a completed degree.</li>
-                    <li>Lead with the track record: three companies since 2019. MedMate is the third.</li>
-                    <li>Photos: free to use with credit &ldquo;{PHOTO_LICENCE.creditText}&rdquo;. No cropping into other people&apos;s branding.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* ------------------------------------------------ FAQ */}
         <section id="faq" className="rp-sec rp-sec-cream">
           <div className="rp-wrap rp-faq">
@@ -493,6 +338,10 @@ export default function RoniPaulHome() {
                   <span className="rp-contact-v">{x.handle || x.label} ↗</span>
                 </a>
               ))}
+              <Link href={`${PAGE_PATH}/press`} className="rp-contact-link">
+                <span className="rp-contact-k">Press kit</span>
+                <span className="rp-contact-v">Bios, facts and photos →</span>
+              </Link>
               <a href={CONTACT.companySite} className="rp-contact-link">
                 <span className="rp-contact-k">Company</span>
                 <span className="rp-contact-v">medmatepharmacy.com →</span>
@@ -526,8 +375,8 @@ export default function RoniPaulHome() {
             {NAV.map(([h, l]) => <a key={h} href={h}>{l}</a>)}
             <a href="#speaking">Speaking</a>
             {SHOW_NEWS && <a href="#news">In the news</a>}
-            <a href="#faq">FAQ</a>
             <a href="#contact">Contact</a>
+            <Link href={`${PAGE_PATH}/press`}>Press kit</Link>
           </nav>
           <nav className="rp-foot-col" aria-label="Essays">
             <h2>Essays</h2>
@@ -545,7 +394,7 @@ export default function RoniPaulHome() {
         <div className="rp-wrap rp-foot-in">
           <span>© 2026 {NAME_TITLE} · Medmate India Technology Private Limited</span>
           <span className="rp-foot-trust">Written by Roni Paul. Figures carry their source and date on the <Link href={`${PAGE_PATH}/facts`}>Facts page</Link>; corrections to the email above.</span>
-          <span className="rp-foot-meta"><a href="#press">Press kit &amp; photo licence</a> · <a href={`${PAGE_PATH}/llms.txt`}>llms.txt</a> · <a href={`${PAGE_PATH}/feed.xml`}>RSS</a> · Updated {UPDATED}</span>
+          <span className="rp-foot-meta"><Link href={`${PAGE_PATH}/press`}>Press kit &amp; photo licence</Link> · <a href={`${PAGE_PATH}/llms.txt`}>llms.txt</a> · <a href={`${PAGE_PATH}/feed.xml`}>RSS</a> · Updated {UPDATED}</span>
         </div>
       </footer>
     </>

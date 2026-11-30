@@ -19,7 +19,6 @@ const FORMATS = ["Keynote", "Fireside", "Panel", "Podcast", "Campus talk", "Work
 const PAST = [
   { n: "College talks across Bengaluru", w: "2026", d: "Campus sessions on leaving medicine to build and on the neighbourhood pharmacy; photos on the profile page." },
   { n: "India Pharma Channel", w: "2026", d: "Conversation with the President of the Bangalore District Chemists & Druggists Association." },
-  { n: "The ₹200 Crore Challenge", w: "Daily since 17 July 2026", d: "A Reel a day for 730 days, on Instagram @the_roni_paul." },
 ];
 const FAQS = [
   { q: "What does Roni Paul speak about?", a: "Entrepreneurship and how to grow a company from scratch, from his own experience of founding three since 2019. Also the neighbourhood pharmacy and why it is losing to apps, quick commerce versus the chemist, founder-market fit, leaving medical school to build companies, building in public, and health-tech from Bengaluru for the rest of India." },
@@ -63,14 +62,14 @@ export default function SpeakingPage() {
           <p className="rp-article-dek">Health-tech entrepreneur from Assam, based in Bengaluru. Founder and CEO of MedMate. Plain-spoken talks on entrepreneurship and how to grow from scratch, the neighbourhood pharmacy, quick commerce, and building a company in public. Colleges, founder events, pharmacy associations, podcasts.</p>
           <div className="rp-speaking-cta">
             <a href={`mailto:${CONTACT.email}?subject=Speaking%20request%20for%20Roni%20Paul`} className="rp-btn rp-btn-gold">Email to book</a>
-            <Link href={`${PAGE_PATH}#press`} className="rp-btn rp-btn-ghost">Press kit</Link>
+            <Link href={`${PAGE_PATH}/press`} className="rp-btn rp-btn-ghost">Press kit</Link>
           </div>
         </header>
         <aside className="rp-tldr" aria-label="Who he is on stage">
           <h2>Who he is on stage</h2>
           <ul>
             <li>Grew up behind a pharmacy counter in Assam, studied medicine, left medical school to build companies. MedMate, incorporated in Bengaluru in July 2026, is his third.</li>
-            <li>Building MedMate in public through the ₹200 Crore Challenge: a Reel a day for 730 days.</li>
+            <li>Building MedMate in public, with a Reel a day on Instagram.</li>
             <li>Speaks on entrepreneurship from his own record, not from theory: the <Link href={`${PAGE_PATH}/notes/how-to-grow-from-scratch`}>seven rules for growing from scratch</Link> each come with the chapter that taught them.</li>
             <li>Speaks the way he writes: from the counter, with numbers that carry a source.</li>
           </ul>
@@ -99,7 +98,7 @@ export default function SpeakingPage() {
           <h2>What organisers get</h2>
           <ul className="rp-list">
             <li>Talk outline and slides a week before the event</li>
-            <li>Approved bio in three lengths and a print-ready headshot, in the <Link href={`${PAGE_PATH}#press`}>press kit</Link></li>
+            <li>Approved bio in three lengths and a print-ready headshot, in the <Link href={`${PAGE_PATH}/press`}>press kit</Link></li>
             <li>A plain-spoken speaker who answers the hard questions</li>
           </ul>
           <h2>Booking</h2>
