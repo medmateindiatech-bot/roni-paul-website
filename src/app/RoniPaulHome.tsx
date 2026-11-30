@@ -537,7 +537,7 @@ export default function RoniPaulHome() {
           </nav>
           <nav className="rp-foot-col" aria-label="MedMate">
             <h2>MedMate</h2>
-            <a href={MEDMATE_URL}>medmatepharmacy.com</a>
+            <a href={MEDMATE_URL}>MedMate Pharmacy</a>
             <a href={`${MEDMATE_URL}/about`}>About MedMate</a>
             <a href={`${MEDMATE_URL}/contact`}>Contact MedMate</a>
           </nav>
