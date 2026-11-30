@@ -15,7 +15,7 @@ export default function NotesShell({ children }: { children: React.ReactNode }) 
             <Link href={`${PAGE_PATH}/notes`}>Notes</Link>
             <Link href={`${PAGE_PATH}/facts`}>Facts</Link>
             <Link href={`${PAGE_PATH}/speaking`}>Speaking</Link>
-            <Link href={`${PAGE_PATH}#about`}>About</Link>
+            <Link href={`${PAGE_PATH}/#about`}>About</Link>
             <Link href={`${PAGE_PATH}/press`}>Press kit</Link>
             <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className="rp-nav-cta">LinkedIn ↗</a>
           </nav>
