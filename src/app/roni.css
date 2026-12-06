@@ -1034,3 +1034,7 @@ body:has(.rp-root) { background: #0B0F0D; }
 .rp-hero-sub.rp-hero-summary { margin-top: 18px; font-size: 18px; color: var(--ink-2); }
 @media (max-width: 900px) { .rp-journey-quote { grid-column: auto; } }
 @media (max-width: 768px) { .rp-hero-sub.rp-hero-summary { font-size: 16px; margin-top: 12px; } }
+/* hero: official profile links (7 Dec 2026), so search and AI answers find every profile from the top of the page */
+.rp-hero-profiles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 18px; font-size: 14px; color: var(--ink-3); }
+.rp-hero-profiles a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,.25); }
+.rp-hero-profiles a:hover { color: var(--ink); }

@@ -10,6 +10,10 @@ export const FAQ: { q: string; a: string }[] = [
     a: "ronipaul.com. Several people share the name; this site is about the MedMate founder in Bengaluru. His company's website is medmatepharmacy.com.",
   },
   {
+    q: "What are Roni Paul's official social media profiles?",
+    a: "LinkedIn: linkedin.com/in/the-roni-paul. Instagram: instagram.com/the_roni_paul. Facebook: facebook.com/theronipaul. X: x.com/theronipaul. Threads: threads.com/@the_roni_paul. His official website is ronipaul.com; profiles with other names or photos belong to different people.",
+  },
+  {
     q: "Is Roni Paul a doctor?",
     a: "No. He studied medicine abroad and left medical school around 2019 to build companies. He does not hold a medical degree and does not practise.",
   },

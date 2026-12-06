@@ -114,6 +114,12 @@ export default function RoniPaulHome() {
                   : <a href="#writing" className="rp-btn rp-btn-ghost">Read the essays</a>}
                 <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className="rp-btn rp-btn-text">LinkedIn ↗</a>
               </div>
+              <p className="rp-hero-profiles">
+                <span>Official profiles:</span>
+                {SOCIAL.filter(x => x.url).map(x => (
+                  <a key={x.key} href={x.url} target="_blank" rel="noopener noreferrer me">{x.label}</a>
+                ))}
+              </p>
               <div className="rp-hero-sig">
                 <span className="rp-sig-mark" role="img" aria-label="Roni Paul's signature" style={{ backgroundImage: `url(${IMG.signature})` }} />
                 <span>Founder, MedMate</span>
