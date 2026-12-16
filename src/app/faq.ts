@@ -27,7 +27,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "How can a pharmacy join MedMate?",
-    a: "Through medmatepharmacy.com. The MedMate Partner console (GST billing, stock and expiry, credit and an online store) costs from ₹299 a month, with the first three months free.",
+    a: "Through medmatepharmacy.com. The MedMate Partner console (GST billing, stock and expiry, credit and an online store) costs from ₹499 a month, with the first three months free.",
   },
   {
     q: "How do I invite Roni Paul to speak or interview him?",

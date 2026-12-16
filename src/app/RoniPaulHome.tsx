@@ -57,10 +57,10 @@ const JOURNEY = [
 ];
 
 const CAPABILITIES = [
-  { k: "Software", t: "Pharmacy management software", d: "Billing, live stock and expiry, and an online store the shop owns. The chemist's whole counter, in one place." },
-  { k: "Doctors", t: "Doctor e-prescription", d: "Digital prescriptions that flow straight from the clinic to the pharmacy, so the order is right before it is packed." },
-  { k: "Delivery", t: "Delivery in minutes", d: "A customer orders from the chemist next door and a MedMate rider brings it home, with live tracking." },
-  { k: "Distribution", t: "Distribution", d: "Stock moves from distributor to shop on the same platform, so the pharmacy is never the one left holding the gap." },
+  { k: "Software", t: "Pharmacy management software", href: "/pharmacy-partner", d: "Billing, live stock and expiry, and an online store the shop owns. The chemist's whole counter, in one place." },
+  { k: "Doctors", t: "Doctor e-prescription", href: "/clinic-software", d: "Digital prescriptions that flow straight from the clinic to the pharmacy, so the order is right before it is packed." },
+  { k: "Delivery", t: "Delivery in minutes", href: "/medicine-home-delivery", d: "A customer orders from the chemist next door and a MedMate rider brings it home, with live tracking." },
+  { k: "Distribution", t: "Distribution", href: "", d: "Stock moves from distributor to shop on the same platform, so the pharmacy is never the one left holding the gap." },
 ];
 
 const BELIEFS = [
@@ -209,12 +209,13 @@ export default function RoniPaulHome() {
               {CAPABILITIES.map((c, i) => (
                 <div key={c.t} className="rp-card is-static rp-reveal" style={{ transitionDelay: `${i * 60}ms` }}>
                   <span className="rp-card-k">{c.k}</span>
-                  <h3 className="rp-card-t">{c.t}</h3>
+                  <h3 className="rp-card-t">{c.href ? <a href={`${MEDMATE_URL}${c.href}`} className="rp-card-link">{c.t}</a> : c.t}</h3>
                   <p className="rp-card-d">{c.d}</p>
                 </div>
               ))}
             </div>
             <p className="rp-medmate-cta rp-reveal"><a href={MEDMATE_URL} className="rp-btn rp-btn-dark">Visit MedMate Pharmacy →</a></p>
+            <p className="rp-medmate-links rp-reveal">Also on the MedMate site: <a href={`${MEDMATE_URL}/medicines`}>medicines A to Z, with composition and MRP</a> · <a href={`${MEDMATE_URL}/about`}>about the company</a></p>
           </div>
         </section>
 

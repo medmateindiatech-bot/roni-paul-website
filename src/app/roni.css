@@ -1038,3 +1038,9 @@ body:has(.rp-root) { background: #0B0F0D; }
 .rp-hero-profiles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 18px; font-size: 14px; color: var(--ink-3); }
 .rp-hero-profiles a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,.25); }
 .rp-hero-profiles a:hover { color: var(--ink); }
+
+/* MedMate section: product cards link to their pages on medmatepharmacy.com (Dec 2026) */
+.rp-root a.rp-card-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+.rp-root a.rp-card-link:hover { text-decoration-color: currentColor; }
+.rp-medmate-links { margin-top: 14px; font-size: 15px; opacity: .85; }
+.rp-root .rp-medmate-links a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
