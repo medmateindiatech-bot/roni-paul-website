@@ -9,6 +9,9 @@ const essays = [...src.matchAll(/slug: "([^"]+)",\s*kind: "([^"]+)",\s*title: "(
 essays.push({ slug: "facts", kind: "Sourced facts", title: "India's pharmacy market in numbers" });
 essays.push({ slug: "speaking", kind: "Speaking", title: "Invite Roni Paul to speak" });
 essays.push({ slug: "pharmacists-by-state", kind: "Sourced facts", title: "Pharmacists per lakh people, by Indian state" });
+essays.push({ slug: "photos", kind: "Photos", title: "Photos of Roni Paul, free to use with credit" });
+// Optional: node scripts/render-essay-cards.js <slug> renders just that card.
+const only = process.argv[2];
 const photo = "data:image/jpeg;base64," + fs.readFileSync(path.join(__dirname, "../public/roni-paul/roni-paul-founder-medmate-bengaluru.jpg")).toString("base64");
 const html = (e) => `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
@@ -26,7 +29,7 @@ h1{position:absolute;left:84px;top:118px;width:760px;margin:0;font-family:Fraunc
 (async () => {
   const b = await puppeteer.launch({ executablePath: CHROME, headless: true });
   const p = await b.newPage(); await p.setViewport({ width: 1200, height: 630 });
-  for (const e of essays) {
+  for (const e of essays.filter(x => !only || x.slug === only)) {
     await p.setContent(html(e), { waitUntil: "load", timeout: 90000 }); await p.evaluate(() => document.fonts.ready); await new Promise(r => setTimeout(r, 1500));
     const out = path.join(__dirname, `../public/roni-paul/og/${e.slug}.jpg`);
     await p.screenshot({ path: out, type: "jpeg", quality: 88, clip: { x: 0, y: 0, width: 1200, height: 630 } }); console.log("wrote", out);

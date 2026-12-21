@@ -12,7 +12,7 @@ import { CONTACT, IMG, NAME, PAGE_PATH, PAGE_URL, PERSON_ID, SITE_URL, UPDATED }
 const DESC = "Roni Paul press kit: approved bios in three lengths, quick facts, a print-ready headshot and the MedMate logo, free to use with credit.";
 
 export const metadata: Metadata = {
-  title: "Press kit: bios, facts and photos",
+  title: { absolute: "Roni Paul press kit: bios, quick facts, photos and logo" },
   description: DESC,
   alternates: { canonical: `${PAGE_PATH}/press` },
   openGraph: { type: "website", url: `${PAGE_PATH}/press`, title: "Roni Paul press kit", description: DESC, images: [{ url: IMG.shareCard, width: 1200, height: 630 }] },
@@ -40,6 +40,14 @@ const FACTS: [string, string][] = [
   ["Sectors", "Health-tech · pharmacy retail · quick commerce · healthcare SaaS"],
   ["Available for", "Podcasts · panels · guest columns · campus talks · press comment"],
   ["Press contact", CONTACT.email],
+];
+
+/* Question-shaped answers (Veritas GEO check, 22 Dec 2026: assistants quote headings phrased as questions). */
+const QA: [string, string][] = [
+  ["Who is Roni Paul?", "Roni Paul is a health-tech entrepreneur from Assam, based in Bengaluru. He is the founder and CEO of MedMate, his third company since 2019."],
+  ["What is MedMate?", "MedMate is a platform that puts India's neighbourhood pharmacies online with software, e-prescriptions and delivery. It is run by Medmate India Technology Private Limited, a Bengaluru company incorporated on 14 July 2026, and is launching in Bengaluru."],
+  ["How do I spell and credit his name?", "Roni Paul, spelled R-O-N-I. Use “Founder & CEO, MedMate” as his title. Photos are free to use with the credit shown on each one."],
+  ["How do I request an interview or comment?", `Email ${CONTACT.email}. For talks and panels, see the speaking page.`],
 ];
 
 const STYLE = [
@@ -116,6 +124,15 @@ export default function PressPage() {
             <p className="rp-press-contact">Interviews and comment: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>. Speaking requests: <Link href={`${PAGE_PATH}/speaking`}>speaking page</Link>.</p>
           </div>
         </div>
+
+        <section className="rp-essay-faq" aria-labelledby="press-qa">
+          <h2 id="press-qa">Questions journalists ask</h2>
+          {QA.map(([q, a]) => (
+            <div key={q} className="rp-press-qa"><h3>{q}</h3><p>{a}</p></div>
+          ))}
+        </section>
+        <p className="rp-stats-src">Check the company details: <a href="https://services.gst.gov.in/services/searchtp" target="_blank" rel="noopener noreferrer">GST portal taxpayer search</a> (GSTIN 29AAVCM1995Q1Z2) and the Ministry of Corporate Affairs register (CIN U86909KA2026PTC224040). Market figures are dated and sourced on the <Link href={`${PAGE_PATH}/facts`}>Facts page</Link>.</p>
+        <p className="rp-stats-src">Page updated <time dateTime={UPDATED}>{new Date(UPDATED).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>.</p>
       </article>
     </NotesShell>
   );

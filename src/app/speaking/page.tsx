@@ -28,7 +28,7 @@ const FAQS = [
 const DESC = "Roni Paul, MedMate founder, is a health-tech and pharmacy retail speaker for colleges and founder events in India: entrepreneurship, building in public.";
 
 export const metadata: Metadata = {
-  title: "Health-tech and pharmacy retail speaker in India",
+  title: { absolute: "Roni Paul: health-tech and pharmacy retail speaker in India" },
   description: DESC,
   alternates: { canonical: `${PAGE_PATH}/speaking` },
   openGraph: { type: "website", url: `${PAGE_PATH}/speaking`, title: "Invite Roni Paul to speak", description: DESC, images: [{ url: "/roni-paul/og/speaking.jpg", width: 1200, height: 630 }] },
@@ -110,6 +110,8 @@ export default function SpeakingPage() {
             <details key={f.q} className="rp-faq-item"><summary>{f.q}<i aria-hidden="true" /></summary><p>{f.a}</p></details>
           ))}
         </section>
+        <p className="rp-stats-src">Sources for the figures in these talks: the chemist count from the <a href="https://aiocd.org/" target="_blank" rel="noopener noreferrer">All India Organisation of Chemists &amp; Druggists</a> (March 2026); registered pharmacists from the <a href="https://cbhidghs.mohfw.gov.in/" target="_blank" rel="noopener noreferrer">National Health Profile (CBHI)</a>; prescription rules from <a href="https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-and-Cosmetics-Act/" target="_blank" rel="noopener noreferrer">CDSCO: Drugs and Cosmetics Act and Rules</a> and the <a href="https://www.mohfw.gov.in/pdf/Telemedicine.pdf" target="_blank" rel="noopener noreferrer">Telemedicine Practice Guidelines, 2020</a>. Every figure is dated on the <Link href={`${PAGE_PATH}/facts`}>Facts page</Link>.</p>
+        <p className="rp-stats-src">Page updated <time dateTime={UPDATED}>{new Date(UPDATED).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>.</p>
         <div className="rp-author-box">
           <Image src={IMG.headshot} alt={`${NAME}, founder and CEO of MedMate, Bengaluru`} width={56} height={56} />
           <p><b>{NAME}</b> is a <Link href={PAGE_PATH || "/"}>health-tech entrepreneur from Assam, based in Bengaluru</Link>, and the founder and CEO of MedMate, the platform where people buy medicine from their neighbourhood pharmacy, delivered in minutes. <Link href={`${PAGE_PATH}/notes`}>Read the essays →</Link></p>

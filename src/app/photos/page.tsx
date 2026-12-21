@@ -7,15 +7,15 @@ import { IMG, NAME, PAGE_PATH, PAGE_URL, PERSON_ID, SITE_URL, UPDATED } from "..
 
 /* Every photo of Roni on one page, at its plain file URL, each with a heading and a caption.
    Built for Google Images: the page, the file names, the alt text and the ImageObject schema all say "Roni Paul". */
-const TITLE = "Roni Paul photos – founder of MedMate, Bengaluru";
+const TITLE = "Roni Paul photos – founder of MedMate, Bengaluru, India";
 const DESC = `Photos of Roni Paul, health-tech entrepreneur and founder of MedMate, in Bengaluru: portraits, talks and at work. ${PHOTOS.length} photos, free to use with credit.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESC,
   alternates: { canonical: `${PAGE_PATH}/photos` },
-  openGraph: { type: "website", url: `${PAGE_PATH}/photos`, title: TITLE, description: DESC, images: [{ url: IMG.headshot, width: 820, height: 880, alt: "Roni Paul, founder and CEO of MedMate" }] },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: [IMG.headshot] },
+  openGraph: { type: "website", url: `${PAGE_PATH}/photos`, title: TITLE, description: DESC, images: [{ url: "/roni-paul/og/photos.jpg", width: 1200, height: 630, alt: "Photos of Roni Paul, founder and CEO of MedMate" }] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: ["/roni-paul/og/photos.jpg"] },
 };
 
 const abs = (p: string) => `${SITE_URL}${p}`;

@@ -7,7 +7,7 @@ import { PERSON_NODE } from "../schema";
 
 export const metadata: Metadata = {
   title: "How many pharmacies are there in India? The data",
-  description: "India has 12.40 lakh chemists and druggists (AIOCD, March 2026). Plus pharmacists, hospitals, prescription rules and chemist margins, each sourced and dated.",
+  description: "India has 12.40 lakh chemists and druggists (AIOCD, March 2026), plus pharmacists, hospitals, prescription rules and margins, each sourced and dated.",
   alternates: { canonical: `${PAGE_PATH}/facts` },
   openGraph: { type: "article", url: `${PAGE_PATH}/facts`, title: "India's pharmacy market in numbers", description: "Sourced figures on India's pharmacies, with dates and sources.", images: [{ url: "/roni-paul/og/facts.jpg", width: 1200, height: 630 }] },
 };
@@ -23,7 +23,7 @@ export default function FactsPage() {
         headline: "India's pharmacy market in numbers", description: metadata.description,
         datePublished: "2026-10-31", dateModified: UPDATED, inLanguage: "en-IN",
         author: { "@id": PERSON_ID }, publisher: { "@id": PERSON_ID },
-        citation: FACTS_SOURCED.map(f => ({ "@type": "CreativeWork", name: `${f.source} (${f.asOf})`, url: f.sourceUrl })),
+        citation: FACTS_SOURCED.map(f => ({ "@type": "CreativeWork", name: `${f.source} (${f.asOf})`, ...(f.sourceUrl ? { url: f.sourceUrl } : {}) })),
         about: FACTS_SOURCED.map(f => ({ "@type": "Thing", name: f.claim })),
       },
       {
@@ -48,7 +48,7 @@ export default function FactsPage() {
             <section key={f.id} id={f.id} className="rp-fact-card">
               <h2>{f.question}</h2>
               <p className="rp-fact-value"><b>{f.value}</b> <span>{f.claim}</span></p>
-              <p className="rp-fact-source">Source: <a href={f.sourceUrl} target="_blank" rel="noopener noreferrer">{f.source}</a> · as of {f.asOf}</p>
+              <p className="rp-fact-source">Source: {f.sourceUrl ? <a href={f.sourceUrl} target="_blank" rel="noopener noreferrer">{f.source}</a> : f.source} · as of {f.asOf}</p>
               {f.note && <p className="rp-fact-note">{f.note}</p>}
             </section>
           ))}

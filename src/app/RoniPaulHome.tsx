@@ -157,7 +157,7 @@ export default function RoniPaulHome() {
                 </li>
               ))}
             </ul>
-            <p className="rp-stats-src">Sources: chemist count from the <a href="https://aiocd.org/" target="_blank" rel="noopener noreferrer">All India Organisation of Chemists &amp; Druggists</a> (12.40 lakh, March 2026); MedMate incorporated 14 July 2026, per the <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer">Ministry of Corporate Affairs</a>. Every figure on this site is dated and sourced on the <Link href={`${PAGE_PATH}/facts`}>Facts page</Link>.</p>
+            <p className="rp-stats-src">Sources: chemist count from the <a href="https://aiocd.org/" target="_blank" rel="noopener noreferrer">All India Organisation of Chemists &amp; Druggists</a> (12.40 lakh, March 2026); MedMate incorporated 14 July 2026, per its Ministry of Corporate Affairs certificate (CIN U86909KA2026PTC224040). Every figure on this site is dated and sourced on the <Link href={`${PAGE_PATH}/facts`}>Facts page</Link>.</p>
           </div>
         </section>
 
