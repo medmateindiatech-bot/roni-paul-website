@@ -383,6 +383,7 @@ export default function RoniPaulHome() {
             <a href="#speaking">Speaking</a>
             {SHOW_NEWS && <a href="#news">In the news</a>}
             <a href="#contact">Contact</a>
+            <Link href={`${PAGE_PATH}/photos`}>Photos</Link>
             <Link href={`${PAGE_PATH}/press`}>Press kit</Link>
           </nav>
           <nav className="rp-foot-col" aria-label="Essays">

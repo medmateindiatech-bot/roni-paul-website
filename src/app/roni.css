@@ -1044,3 +1044,16 @@ body:has(.rp-root) { background: #0B0F0D; }
 .rp-root a.rp-card-link:hover { text-decoration-color: currentColor; }
 .rp-medmate-links { margin-top: 14px; font-size: 15px; opacity: .85; }
 .rp-root .rp-medmate-links a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* /photos: every photo of Roni with a heading and caption (Google Images, Dec 2026) */
+.rp-article.rp-photos-page { max-width: 1120px; }
+.rp-photos-page .rp-article-head { max-width: 760px; }
+.rp-photos { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; align-items: start; }
+.rp-pic { margin: 0; display: grid; gap: 14px; }
+.rp-pic-img { display: block; border-radius: var(--rad); overflow: hidden; background: var(--cream); border: 1px solid var(--line); }
+.rp-root .rp-pic-img img, .rp-pic-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rp-pic-h { font-family: var(--serif); font-size: 22px; line-height: 1.2; letter-spacing: -.01em; }
+.rp-pic figcaption p { margin-top: 6px; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+.rp-pic-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: var(--mono); font-size: 12px !important; letter-spacing: .04em; }
+.rp-root .rp-pic-meta a, .rp-pic-meta a { color: var(--gold-ink, var(--gold)); }
+@media (max-width: 768px) { .rp-photos { grid-template-columns: 1fr; gap: 32px; } }

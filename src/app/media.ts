@@ -81,6 +81,7 @@ export const PHOTOS: Photo[] = [
   { src: "/roni-paul/gallery/roni-paul-presenting-with-headset-mic.jpg", alt: "Roni Paul, founder of MedMate, presenting with a headset mic, slides on screen behind him", cap: "Presenting", ratio: "natural", w: 1600, h: 1066 },
   { src: "/roni-paul/gallery/roni-paul-arriving-at-college-talk.jpg", alt: "Roni Paul, founder of MedMate, arriving with his team for a college talk in Bengaluru", cap: "Arriving for the talk", ratio: "natural", w: 924, h: 1000 },
   { src: "/roni-paul/gallery/roni-paul-on-stage-square.jpg", alt: "Roni Paul, founder of MedMate, on stage with a clicker, mid-talk at a college in Bengaluru", cap: "Mid-talk", ratio: "natural", w: 1280, h: 1280 },
+  { src: "/roni-paul/gallery/roni-paul-medmate-founder-headshot-square.jpg", alt: "Roni Paul, founder and CEO of MedMate, smiling, close-up portrait in Bengaluru", cap: "Portrait", ratio: "square", w: 1000, h: 1000 },
   { src: "/roni-paul/gallery/roni-paul-founder-working-laptop-square.jpg", alt: "Roni Paul, MedMate founder, working on his laptop in Bengaluru", cap: "At work", ratio: "square", w: 1080, h: 1080 },
   // Add more (drop the file in public/roni-paul/gallery/ first): { src, alt, cap, ratio: "natural", w, h }
 ];
@@ -100,6 +101,9 @@ export const BANNER = {
 };
 
 /* Photo licence shown in the press kit and in ImageObject schema. */
+/* Anchor id for a photo on /photos, from its descriptive file name. */
+export const photoSlug = (p: Photo) => p.src.split("/").pop()!.replace(/\.[a-z]+$/i, "");
+
 export const PHOTO_LICENCE = {
   creditText: "Courtesy Roni Paul / MedMate",
   license: "https://creativecommons.org/licenses/by-nd/4.0/",

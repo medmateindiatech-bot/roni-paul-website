@@ -71,7 +71,7 @@ export default function PressPage() {
         <header className="rp-article-head">
           <p className="rp-eyebrow">Press kit · {NAME}</p>
           <h1 className="rp-article-h1">Everything you need to write about Roni</h1>
-          <p className="rp-article-dek">Approved bios in three lengths, quick facts, a print-ready headshot and the MedMate logo. Copy, download, publish. More photos are in the <Link href={`${PAGE_PATH}/#gallery`}>gallery</Link>, each with its own download.</p>
+          <p className="rp-article-dek">Approved bios in three lengths, quick facts, a print-ready headshot and the MedMate logo. Copy, download, publish. More photos are on the <Link href={`${PAGE_PATH}/photos`}>photos page</Link>, each with its own download.</p>
         </header>
 
         <div className="rp-press">

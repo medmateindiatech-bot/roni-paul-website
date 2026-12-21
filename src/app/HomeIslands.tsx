@@ -238,14 +238,14 @@ export function GallerySection() {
               <button type="button" aria-label="Scroll photos right" onClick={() => nudge(1)}>›</button>
             </div>
           </div>
-          <p className="rp-sec-sub rp-gallery-sub">Tap any photo to view it large and download it. Free to use with credit.</p>
+          <p className="rp-sec-sub rp-gallery-sub">Tap any photo to view it large and download it. Free to use with credit. <Link href={`${PAGE_PATH}/photos`}>All photos of Roni Paul →</Link></p>
         </div>
       </div>
       <div className="rp-strip-wrap">
         <div className="rp-gallery" ref={strip}>
           {PHOTOS.map((ph, i) => (
             <button key={ph.src} type="button" className={`rp-tile is-${ph.ratio} rp-reveal`} style={{ transitionDelay: `${i * 50}ms`, ...(ph.ratio === "natural" ? { width: `calc(var(--tile-h) * ${(ph.w / ph.h).toFixed(4)})` } : {}) }} onClick={() => setOpen(i)} aria-label={`Open photo: ${ph.alt}`}>
-              <Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} sizes="(max-width: 768px) 70vw, 720px" />
+              <Image src={ph.src} alt={ph.alt} width={ph.w} height={ph.h} unoptimized />
               <span className="rp-tile-cap">{ph.cap}</span>
             </button>
           ))}
