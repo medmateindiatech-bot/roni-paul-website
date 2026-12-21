@@ -84,7 +84,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
         description: n.dek,
         abstract: n.summary.join(" "),
         datePublished: n.date,
-        dateModified: n.date,
+        dateModified: n.updated || n.date,
         articleSection: n.kind,
         speakable: { "@type": "SpeakableSpecification", cssSelector: [".rp-article-h1", ".rp-article-dek"] },
         wordCount: n.body.join(" ").split(/\s+/).length,
@@ -124,7 +124,7 @@ export default async function NotePage({ params }: { params: Promise<Params> }) 
           <div className="rp-byline">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={IMG.headshotThumb} alt={`${NAME}, founder and CEO of MedMate`} width={44} height={44} />
-            <span><b>{NAME}</b><span>{NAME_TITLE.replace(`${NAME}, `, "")} · <time dateTime={n.date}>{fmt(n.date)}</time> · {n.readMins} min read</span></span>
+            <span><b>{NAME}</b><span>{NAME_TITLE.replace(`${NAME}, `, "")} · <time dateTime={n.date}>{fmt(n.date)}</time>{n.updated && n.updated !== n.date ? <> · Updated <time dateTime={n.updated}>{fmt(n.updated)}</time></> : null} · {n.readMins} min read</span></span>
           </div>
         </header>
         <aside className="rp-tldr" aria-label="Summary">

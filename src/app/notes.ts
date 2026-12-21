@@ -15,6 +15,8 @@ export type Note = {
   seoDescription?: string;
   dek: string;
   date: string; // ISO yyyy-mm-dd
+  /* Date of the last real content change (ISO); feeds dateModified, sitemap lastmod and the byline. */
+  updated?: string;
   readMins: number;
   keywords: string[];
   /* Three-line TL;DR shown at the top; also the Article `abstract` and what AI assistants quote. */
@@ -97,19 +99,21 @@ const ALL_NOTES: Note[] = [
     slug: "the-customer-who-moved",
     kind: "Visionary",
     title: "The customer who moved",
-    seoTitle: "Why chemists are losing to quick commerce",
+    seoTitle: "Why are pharmacy sales falling? The customer moved",
+    seoDescription: "Pharmacy sales are falling in India's neighbourhoods not because the shop got worse, but because the customer moved online. A chemist's-eye view.",
     dek: "The customer didn't leave the chemist. They moved. The restaurant went online, the kirana went online. Why should the medical shop be the one left out?",
     date: "2026-09-09",
+    updated: "2026-12-22",
     readMins: 5,
-    keywords: ["quick commerce pharmacy India", "neighbourhood chemist vs apps", "local pharmacy online delivery", "medicine delivery Bengaluru"],
+    keywords: ["pharmacy sales falling", "why are medical shop sales going down", "quick commerce pharmacy India", "neighbourhood chemist vs apps", "local pharmacy online delivery", "medicine delivery Bengaluru"],
     summary: [
       "Pharmacy customers did not leave the neighbourhood chemist; they moved to apps because the app comes to their couch and the shop cannot.",
       "Quick-commerce platforms solved delivery only for their own warehouses, and a single shop cannot afford an app, riders and software of its own.",
       "MedMate puts the shop on the app and sends the rider, so the customer orders from the chemist they already trust, delivered in minutes.",
     ],
     faqs: [
-      { q: "Why are neighbourhood pharmacies in India losing customers to apps?", a: "Not because the shops are worse. The customer still trusts them but has stopped walking to them. Apps deliver to the door in minutes from warehouses, and a single chemist has had no software, no rider and no money to build either." },
-      { q: "Can a local chemist compete with quick-commerce medicine delivery?", a: "Yes, if it has the same tools. On MedMate a shop goes live on the app, customers nearby order from it, and a MedMate rider delivers in minutes. The shop keeps the customer, the margin and the relationship." },
+      { q: "Why are pharmacy sales falling in Indian neighbourhoods?", a: "Not because the shops are worse. The customer still trusts them but has stopped walking to them. Apps deliver to the door in minutes from warehouses, and a single chemist has had no software, no rider and no money to build either." },
+      { q: "How can a neighbourhood chemist win back customers who now order online?", a: "By being where they now order. On MedMate a shop goes live on the app, customers nearby order from it, and a MedMate rider delivers in minutes. The shop keeps the customer, the margin and the relationship." },
       { q: "Why can't quick commerce simply absorb medicines like groceries?", a: "Medicine needs a pharmacist who checks the prescription and is accountable for it under the Drugs and Cosmetics Rules, a cold chain for insulin, and someone who notices when this month's dose differs from last month's. Warehouses are not built for that; neighbourhood chemists have done it for decades." },
     ],
     body: [
@@ -124,6 +128,7 @@ const ALL_NOTES: Note[] = [
       "That is the gap MedMate exists to close. Your shop goes live on the app. [People in your area](https://medmatepharmacy.com/pharmacy-near-me) open it and see your name, your stock, your prices. They order from you. A rider picks it up from your counter and takes it to their door. You do not need an app. You do not need a delivery boy. We built that part so you do not have to. And the customer stays yours, because they are ordering from the shop they always trusted, just from home now.",
       "## Why the pharmacy is different",
       "I am often asked why quick commerce cannot simply absorb medicine the way it absorbed groceries. Because medicine is not groceries. It needs a prescription checked by a pharmacist who is accountable for it. It needs a cold chain for insulin. It needs someone who will notice that this month's dose is different from last month's and ask why. A warehouse is not built for any of that. A neighbourhood chemist has done all of it, quietly, for thirty years.",
+      "The detailed version, the seven gaps inside the shop that send an order to an app, is in [why chemists lose customers to quick commerce](/notes/why-chemists-lose-to-quick-commerce).",
       "So the answer was never one more faceless pharmacy app. It was giving the corner shop the same technology the giants had, and connecting it to the families living a few streets away. Namma means ours. Our shops, our streets, our fight. The restaurant went online. The kirana went online. It is the medical shop's turn.",
     ],
   },
@@ -362,12 +367,13 @@ const ALL_NOTES: Note[] = [
     slug: "e-prescription-rules-indian-clinic",
     kind: "Builder",
     title: "The prescription is the product",
-    seoTitle: "E-prescription rules for Indian clinics",
-    seoDescription: "What Indian law says about digital prescriptions, Schedule H and H1, telemedicine and online pharmacies, and why the pharmacist's check is the product.",
+    seoTitle: "E-prescription rules in India: what a valid one needs",
+    seoDescription: "E-prescription rules in India: what a valid digital prescription must show, Schedule H and H1, the 2020 telemedicine guidelines and online pharmacies.",
     dek: "Every rule that governs medicine in India ends at the same place: a registered pharmacist reading a prescription before the strip leaves the shop. Build around that, not around it.",
     date: "2026-11-04",
-    readMins: 6,
-    keywords: ["e-prescription rules India", "digital prescription India legal", "Schedule H1 register", "telemedicine practice guidelines 2020 prescription", "e-pharmacy rules India status", "doctor e-prescription pharmacy"],
+    updated: "2026-12-22",
+    readMins: 7,
+    keywords: ["e-prescription rules India", "valid prescription format India", "what must a prescription include India", "digital prescription India legal", "Schedule H1 register", "telemedicine practice guidelines 2020 prescription", "e-pharmacy rules India status", "doctor e-prescription pharmacy"],
     summary: [
       "Schedule H medicines may be sold only against a registered medical practitioner's prescription; Schedule H1, introduced in 2013, adds a sales register the chemist must keep for three years.",
       "The Telemedicine Practice Guidelines of March 2020 made a signed digital prescription legal for most medicines, excluding Schedule X and narcotic or psychotropic drugs, and allow the doctor to send it straight to a pharmacy with the patient's consent.",
@@ -376,6 +382,7 @@ const ALL_NOTES: Note[] = [
     faqs: [
       { q: "Can a doctor in India issue a prescription digitally?", a: "Yes. Under the Telemedicine Practice Guidelines of 25 March 2020, a registered medical practitioner may prescribe after a teleconsultation for most medicines, must give the patient a signed copy, and may send it directly to a pharmacy with the patient's consent. Schedule X drugs and narcotic or psychotropic substances are excluded." },
       { q: "What is the difference between Schedule H and Schedule H1?", a: "Both require a registered practitioner's prescription. Schedule H1, introduced in 2013, covers a stricter list including higher-generation antibiotics and anti-TB drugs, and the chemist must record each sale in a register kept for three years." },
+      { q: "What must a valid e-prescription in India include?", a: "The doctor's name, qualification and registration number; the patient's name and age; the date; the medicines with strength, dose, frequency and duration, generic names preferred; and the doctor's signature. A pharmacist dispensing Schedule H drugs also needs the patient's address and the total quantity." },
       { q: "Are online pharmacies legal in India?", a: "The draft e-pharmacy rules of 2018 have not been notified. Online sale is governed by the existing Drugs and Cosmetics Act and Rules, which require a licensed retailer and a registered pharmacist to dispense against a valid prescription, the same as at the counter." },
     ],
     body: [
@@ -388,7 +395,10 @@ const ALL_NOTES: Note[] = [
       "## The 2020 telemedicine guidelines: the digital prescription became real",
       "On 25 March 2020, in the first week of the lockdown, the Board of Governors then running the Medical Council of India issued the [Telemedicine Practice Guidelines](/facts#telemedicine-guidelines) as an appendix to the ethics regulations of 2002. They did three things that matter here.",
       "They made a consultation over video, audio or text a legitimate medical consultation. They allowed the doctor to prescribe after it, for everything except a prohibited list: Schedule X drugs and narcotic or psychotropic substances under the NDPS Act, and medicines that need a physical examination first. And they said the doctor must give the patient a signed copy of the prescription, and may send it directly to a pharmacy if the patient explicitly consents.",
-      "That last sentence is the whole bridge between a clinic and a chemist. A prescription can now travel from the doctor's screen to the pharmacist's screen with the patient's permission, signed, without a photograph on WhatsApp in between.",
+      "## What a valid e-prescription must show",
+      "Put the telemedicine guidelines, the medical council's ethics regulations and the Drugs Rules side by side and a valid digital prescription in India comes down to a short checklist. A pharmacist who receives one without these parts should ask before dispensing.",
+      "| Part | What it must show | Where the rule comes from\n| Doctor | Name, qualification, registration number, address and contact | Telemedicine guidelines 2020; ethics regulations 2002\n| Patient | Name and age; for Schedule H drugs, also the address | Telemedicine guidelines 2020; Drugs Rules, rule 65\n| Date | The date of the consultation | Telemedicine guidelines 2020; Drugs Rules, rule 65\n| Medicines | Name, preferably generic and in capitals, with strength, dosage form, dose, frequency and duration | Ethics regulations 2002, amended 2016\n| Quantity | The total amount to be supplied | Drugs Rules, rule 65\n| Signature | The doctor's signature, digital or scanned, on the copy the patient and pharmacy receive | Telemedicine guidelines 2020\n| Excluded drugs | No Schedule X or narcotic and psychotropic drugs on a teleconsultation prescription | Telemedicine guidelines 2020",
+      "That last rule in the 2020 guidelines, sending the signed prescription to a pharmacy with consent, is the whole bridge between a clinic and a chemist. A prescription can now travel from the doctor's screen to the pharmacist's screen with the patient's permission, signed, without a photograph on WhatsApp in between.",
       "## What the lockdown added",
       "The same month, the Health Ministry allowed retail licence holders to deliver medicines to the doorstep against a prescription received physically or by email, keeping Schedule H1, Schedule X and narcotics out of doorstep delivery. It was a pandemic measure, but it drew the line every delivery model has lived with since: the chemist delivers, against a prescription, with the stricter schedules handled at the counter.",
       "## The e-pharmacy rules that never came",

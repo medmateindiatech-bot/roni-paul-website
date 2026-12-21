@@ -22,6 +22,10 @@ export const FAQ: { q: string; a: string }[] = [
     a: "MedMate is a platform, not a pharmacy: licensed neighbourhood pharmacies sell and dispense the medicines, and MedMate gives them software, an online store, e-prescriptions and delivery. It is launching soon in Bengaluru.",
   },
   {
+    q: "Who is the founder of MedMate?",
+    a: "Roni Paul founded MedMate (Medmate India Technology Private Limited, Bengaluru) in 2026 and is its CEO. It is not connected to other companies abroad that use the name Medmate.",
+  },
+  {
     q: "Which companies has Roni Paul founded?",
     a: "Three: a hospitality business launched into Covid, which closed; a media agency he still runs; and MedMate, incorporated in 2026. In between he was Chief Operating Officer of a Bengaluru healthcare startup.",
   },

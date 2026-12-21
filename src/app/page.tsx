@@ -96,7 +96,7 @@ const ARTICLES = NOTES.map(n => ({
   description: n.dek,
   url: `${PAGE_URL}/notes/${n.slug}`,
   datePublished: n.date,
-  dateModified: n.date,
+  dateModified: n.updated || n.date,
   author: { "@id": PERSON_ID },
   keywords: n.keywords.join(", "),
 }));
