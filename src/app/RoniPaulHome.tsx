@@ -215,7 +215,7 @@ export default function RoniPaulHome() {
               ))}
             </div>
             <p className="rp-medmate-cta rp-reveal"><a href={MEDMATE_URL} className="rp-btn rp-btn-dark">Visit MedMate Pharmacy →</a></p>
-            <p className="rp-medmate-links rp-reveal">Also on the MedMate site: <a href={`${MEDMATE_URL}/medicines`}>medicines A to Z, with composition and MRP</a> · <a href={`${MEDMATE_URL}/about`}>about the company</a></p>
+            <p className="rp-medmate-links rp-reveal">Also on the MedMate site: <a href={`${MEDMATE_URL}/bengaluru`}>online medicine delivery in Bangalore, area by area</a> · <a href={`${MEDMATE_URL}/medicines`}>medicines A to Z, with composition and MRP</a> · <a href={`${MEDMATE_URL}/about`}>about the company</a></p>
           </div>
         </section>
 
